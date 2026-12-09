@@ -5,3 +5,4 @@ __pycache__/
 slurm-*.out
 rsp/shear_objects/
 nersc/shear_objects/
+nersc/slurm-out/

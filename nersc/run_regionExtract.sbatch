@@ -1,14 +1,14 @@
 #!/bin/bash
-#SBATCH --job-name=regionExtract
+#SBATCH --job-name=regionExtract2
 #SBATCH --account=m1727
 #SBATCH --constraint=cpu
-#SBATCH --qos=shared
-#SBATCH --cpus-per-task=8
-#SBATCH --time=03:00:00
-#SBATCH --output=slurm-%j.out
+#SBATCH --qos=debug
+#SBATCH --cpus-per-task=4
+#SBATCH --time=00:30:00
+#SBATCH --output=slurm-out/%j.out
 #
-# Run nersc/ShearObject_regionExtract.ipynb as a batch job (about 10 s per tract via the Butler;
-# a ~525-tract region takes ~1.5 h). The notebook is converted to a script at job start, so
+# Run nersc/ShearObject_regionExtract.ipynb as a batch job (fast via the Butler;
+# a ~150-tract region takes ~10 min). The notebook is converted to a script at job start, so
 # the job always uses the notebook's current parameters (REGION, magnitude/S/N cuts, ...).
 # Tracts already written are skipped, so a job that stops part way can simply be resubmitted.
 #
