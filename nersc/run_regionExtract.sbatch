@@ -1,10 +1,10 @@
 #!/bin/bash
-#SBATCH --job-name=regionExtract2
+#SBATCH --job-name=regionExtract3-bigBatch
 #SBATCH --account=m1727
 #SBATCH --constraint=cpu
-#SBATCH --qos=debug
+#SBATCH --qos=regular
 #SBATCH --cpus-per-task=4
-#SBATCH --time=00:30:00
+#SBATCH --time=04:00:00
 #SBATCH --output=slurm-out/%j.out
 #
 # Run nersc/ShearObject_regionExtract.ipynb as a batch job (fast via the Butler;
