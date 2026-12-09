@@ -7,7 +7,7 @@ Analysis code for relation between stellar shear response and PSF error.
 | `simulation/` | Laptop, Stanford Sherlock | Star-grid catalog generation, shear-response (R) calculation, bootstrap fits, plotting |
 | `nersc/` | NERSC (and the RSP) | ShearObject notebooks that read DP2 through `common/dp2_access.py`, NERSC scripts and Slurm job files |
 | `rsp/` | Rubin Science Platform | RSP-only notebooks (`*-RSP.ipynb`: TAP queries, Firefly image display) |
-| `common/` | Mixed | Shared helper code used across platforms: `dp2_access.py` (DP2 ShearObject/Object via Butler or TAP), `shear_tools.py` (matching and response helpers) |
+| `common/` | Mixed | Shared helper code used across platforms: `dp2_access.py` (DP2 ShearObject/Object via Butler or TAP), `shear_tools.py` (matching and response helpers), `star_catalog.py` (TXPipe DP2 star-catalog HDF5 reader) |
 
 ## Running the ShearObject notebooks at NERSC
 
