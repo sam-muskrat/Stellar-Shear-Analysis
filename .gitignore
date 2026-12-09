@@ -4,3 +4,4 @@ __pycache__/
 .ipynb_checkpoints/
 slurm-*.out
 rsp/shear_objects/
+nersc/shear_objects/
